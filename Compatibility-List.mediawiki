@@ -16,4 +16,7 @@
 |-
 |[https://github.com/griffpatch/Scratch3-Dev-Tools Scratch3 Dev Tools]
 |✔️
+|-
+|[https://github.com/JeffaloBob/scratch-image-uploader Scratch Image Uploader]
+|✔️
 |}
