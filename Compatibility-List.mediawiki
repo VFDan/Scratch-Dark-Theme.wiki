@@ -1,0 +1,19 @@
+{|
+|-
+|✔️ 
+|Complete Support
+|-
+|➖
+|Partial Support
+|-
+|❓
+|Unknown Support
+|-
+|❌
+|No Support
+|}
+{| class="wikitable"
+|-
+|[https://github.com/griffpatch/Scratch3-Dev-Tools Scratch3 Dev Tools]
+|✔️
+|}
